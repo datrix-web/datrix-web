@@ -1,4 +1,4 @@
-# Mahmoud Laban - Datrix
+# Datrix
 
 Web developer from Egypt. I build fast, mobile-friendly websites for local businesses: restaurants, shops, clinics, pharmacies and salons. Arabic-first, with WhatsApp ordering built in.
 
