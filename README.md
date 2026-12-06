@@ -1,17 +1,18 @@
 # Datrix
 
-Web developer from Egypt. I build fast, mobile-friendly websites for local businesses: restaurants, shops, clinics, pharmacies and salons. Arabic-first, with WhatsApp ordering built in.
+Web developer from Alexandria, Egypt. I build fast, mobile-friendly, Arabic-first websites and systems for local businesses: restaurants, shops, clinics, gyms, pharmacies and salons.
 
-## Demo websites (concept samples)
+Special offer: 25% off for the first 5 clients.
 
-These are concept demos I built to show my style of work. The business names, details and reviews inside them are fictional samples, not real clients.
+Website: https://datrix-web.github.io
 
-- Restaurant: https://files.instinct.com/jo2z3bltdsam
-- Clothing shop: https://files.instinct.com/48gxp0rq083q
-- Clinic: https://files.instinct.com/o3pj8cg9xr25
-- Pharmacy: https://files.instinct.com/u1e4qdnptrx4
-- Salon: https://files.instinct.com/mhu1sq7iktyj
+## Live demos (concept samples, fictional businesses)
 
-Screenshots and details live in the datrix-demo-websites repo.
+- Dental clinic system, online booking: https://datrix-web.github.io/asnanak/
+- Gym management system: https://datrix-web.github.io/progym/
+- Delivery system: https://datrix-web.github.io/tawsil/
+- Shakwa, find who to complain to and get a ready complaint: https://datrix-web.github.io/shakwa/
+- Balabaldi, understand any contract in plain Arabic: https://datrix-web.github.io/balabaldi/
+- Kashif, check a message or offer for scam signs: https://datrix-web.github.io/kashif/
 
 Contact: viewrsai1@gmail.com
